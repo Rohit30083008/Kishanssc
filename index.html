@@ -584,6 +584,70 @@ header,.bn{-webkit-backdrop-filter:none!important;backdrop-filter:none!important
 .ex:after{display:none}
 html.rm .cgl .tag:before{animation:none}
 @media(prefers-reduced-motion:no-preference){.cgl{animation:vin .5s both}}
+
+.dvb{position:relative;display:grid;gap:26px;padding:34px 26px;border:2px solid var(--ln);border-radius:26px;background:linear-gradient(135deg,#17120d,#2a1608 60%,#3a1b05);color:#fff;box-shadow:8px 8px 0 var(--ac),0 30px 60px -30px rgba(255,90,20,.5);overflow:hidden}
+.dvb:before{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,40,.45),transparent 65%);pointer-events:none}
+.dvb .hotr{position:absolute;top:16px;right:16px;background:#f6b02a;color:#17120d;border:2px solid #17120d;border-radius:99px;padding:5px 12px;font:700 11px/1 var(--mono,monospace);letter-spacing:.06em;z-index:2}
+.dvb .mono{color:#ffb070}
+.dvb h2{font-family:'Fraunces',serif;font-size:clamp(34px,6vw,58px);line-height:1;margin:8px 0 14px;color:#fff;letter-spacing:-.02em}
+.dvb h2 em{color:#ff7a2f;font-style:italic}
+.dvp{font-size:16px;line-height:1.65;color:#e9dccd;max-width:560px}.dvp b{color:#fff}
+.dvq{margin:16px 0;padding-left:14px;border-left:3px solid #ff7a2f;font:italic 600 19px/1.4 'Fraunces',serif;color:#ffd9b8;max-width:520px}
+.dvt{display:flex;flex-wrap:wrap;gap:8px}.dvt span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:7px 13px;font-size:13px;font-weight:600}
+.dvs{list-style:none;margin:0;padding:0;display:grid;gap:12px;position:relative;z-index:1}
+.dvs li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px 16px}
+.dvs i{font:700 13px/1 monospace;font-style:normal;background:#ff5a1f;color:#fff;border-radius:10px;padding:8px 9px;flex:none}
+.dvs b{display:block;font-size:16px}.dvs span{display:block;font-size:13.5px;color:#d8c6b3;margin-top:3px}
+.dvc{display:grid;gap:10px;position:relative;z-index:1}
+.dvh small{font:700 12px/1 monospace;letter-spacing:.14em;color:#17120d;background:#f6b02a;border-radius:6px;padding:5px 9px}
+.dvh b{display:block;font:700 26px/1.15 'Fraunces',serif;margin-top:10px}
+.dvk{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:#fff;color:#17120d;text-decoration:none;font-weight:700;border:2px solid #17120d;box-shadow:4px 4px 0 #ff5a1f;transition:transform .15s,box-shadow .15s;word-break:break-all}
+.dvk:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #ff5a1f}
+.dvk i{font-size:22px;color:#ff5a1f;flex:none}.dvk small{display:block;font:600 11px/1 monospace;color:#7a6a5a;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.dvk.t{background:#ff5a1f;color:#fff}.dvk.t i,.dvk.t small{color:#fff}
+.dvk.j{background:#f6b02a}.dvk.j i{color:#17120d}
+@media(min-width:900px){.dvb{grid-template-columns:1.3fr 1fr;padding:44px 40px}.dvl{grid-row:span 2}.dvc{grid-column:2}}
+.dvt2{position:relative;display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:20px;border:2px solid var(--ln);background:linear-gradient(120deg,#17120d,#3a1b05);color:#fff;text-decoration:none;box-shadow:6px 6px 0 var(--ac)}
+.dvt2 .hotr{position:absolute;top:-12px;left:18px;background:#f6b02a;color:#17120d;border:2px solid #17120d;border-radius:99px;padding:4px 10px;font:700 10px/1 monospace}
+.dvt2 div{flex:1;min-width:0}.dvt2 small{font:700 11px/1 monospace;letter-spacing:.12em;color:#ffb070}
+.dvt2 b{display:block;font:700 20px/1.25 'Fraunces',serif;margin:6px 0 4px}.dvt2 span:not(.hotr){font-size:13px;color:#e0cdb8;word-break:break-all}
+.dvt2>i{font-size:20px;color:#ff7a2f}
+/* notice box */
+.nbx{position:fixed;left:16px;bottom:24px;z-index:90;width:min(340px,calc(100vw - 32px));display:none;gap:10px;padding:16px 16px 14px;border:2px solid var(--ln);border-radius:18px;background:var(--bg,#fff);color:var(--tx,#17120d);box-shadow:5px 5px 0 var(--ac),0 18px 40px -16px rgba(0,0,0,.35);animation:nbin .45s cubic-bezier(.2,.9,.3,1.2)}
+.nbx.on{display:grid}
+.nbx b{font-size:15px}.nbx p{margin:0;font-size:13.5px;line-height:1.5;opacity:.85}
+.nbx .nr{display:flex;gap:8px;align-items:center}
+.nbx a{background:#ff5a1f;color:#fff;border:2px solid #17120d;border-radius:99px;padding:8px 14px;font-weight:700;font-size:13px;text-decoration:none;box-shadow:2px 2px 0 #17120d}
+.nbx button{background:none;border:2px solid var(--ln);border-radius:99px;padding:7px 12px;font-weight:600;font-size:13px;color:inherit;cursor:pointer}
+.nbx .nx{position:absolute;top:8px;right:8px;border:0;width:26px;height:26px;padding:0;font-size:18px;line-height:1}
+@keyframes nbin{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:979px){.nbx{bottom:84px}}
+
+.rvh{padding:6px 0 10px}.rv+.sh,#work+.sh{margin-top:48px}.rvw{padding-bottom:10px}
+.rvbd{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ln);border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700;background:var(--bg)}
+.rvbd i{width:9px;height:9px;border-radius:50%;background:#1fb26a;box-shadow:0 0 0 0 rgba(31,178,106,.6);animation:rvp 1.8s infinite}
+@keyframes rvp{70%{box-shadow:0 0 0 9px rgba(31,178,106,0)}100%{box-shadow:0 0 0 0 rgba(31,178,106,0)}}
+.rvlb{display:block;margin:26px 0 4px;font:700 12px/1 monospace;letter-spacing:.3em;color:var(--ac)}
+.rvhi{margin:0;font:italic 500 clamp(22px,4vw,34px)/1 'Fraunces',serif;opacity:.75}
+.rvn{margin:0;font:900 clamp(78px,21vw,230px)/.86 'Fraunces',serif;letter-spacing:-.045em;color:var(--ink)}
+.rvs{max-width:560px;font-size:clamp(16px,2.2vw,20px);line-height:1.55;margin:20px 0 22px;opacity:.85}
+.rvb{display:flex;flex-wrap:wrap;gap:12px}
+.rvbt{display:inline-block;padding:13px 22px;border:2px solid var(--ln);border-radius:99px;font-weight:700;text-decoration:none;color:inherit;background:var(--bg);box-shadow:3px 3px 0 var(--ln);transition:transform .15s}
+.rvbt:hover{transform:translate(-2px,-2px)}.rvbt.p{background:var(--ac);color:#fff}
+.rvst{display:grid;grid-template-columns:repeat(2,1fr);margin-top:34px;border-top:2px solid var(--ln);border-bottom:2px solid var(--ln)}
+.rvst div{padding:18px 6px;border-bottom:1px solid var(--ln)}.rvst div:nth-child(odd){border-right:1px solid var(--ln);padding-right:10px}.rvst div:nth-child(even){padding-left:18px}
+.rvst b{display:block;font:900 clamp(34px,6vw,56px)/1 'Fraunces',serif}.rvst span{font:600 12px/1 monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.65}
+@media(min-width:760px){.rvst{grid-template-columns:repeat(4,1fr)}.rvst div{border:0;border-right:1px solid var(--ln);padding:20px 22px}.rvst div:last-child{border:0}.rvst div:nth-child(even){padding-left:22px}}
+.rvw .mono{display:block;margin-bottom:14px}
+.rvtg{display:flex;flex-wrap:wrap;gap:8px}.rvtg span{border:2px solid var(--ln);border-radius:99px;padding:7px 14px;font-weight:700;font-size:13.5px;background:var(--bg)}
+.rvgh{font:800 28px/1 'Fraunces',serif;margin:30px 0 14px}
+.rvg{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:700px){.rvg{grid-template-columns:repeat(2,1fr)}}@media(min-width:1000px){.rvg{grid-template-columns:repeat(3,1fr)}}
+.rvc{display:block;padding:20px;border:2px solid var(--ln);border-radius:20px;background:var(--bg);text-decoration:none;color:inherit;box-shadow:4px 4px 0 var(--ln);transition:transform .15s,box-shadow .15s}
+.rvc:hover{transform:translate(-3px,-3px);box-shadow:7px 7px 0 var(--ac)}
+.rvc small{font:700 11px/1 monospace;letter-spacing:.12em;color:var(--ac)}.rvc b{display:block;font:800 22px/1.2 'Fraunces',serif;margin:10px 0 6px}.rvc p{margin:0 0 12px;font-size:14px;opacity:.78;line-height:1.5}
+.rvc div{display:flex;flex-wrap:wrap;gap:6px}.rvc div span{font-size:12px;font-weight:700;border:1.5px solid var(--ln);border-radius:99px;padding:4px 10px}
+.rvc.hot{background:linear-gradient(135deg,#ff5a1f,#f6a02a);color:#fff;border-color:#17120d}.rvc.hot small{color:#17120d}.rvc.hot div span{border-color:rgba(255,255,255,.7)}
 </style>
 </head>
 <body><a class="skip" href="#exams">Skip to content</a><div id="sp3"></div>
@@ -617,7 +681,8 @@ html.rm .cgl .tag:before{animation:none}
 <div class="strip" aria-label="Updates"><div class="tk" id="tk"></div></div>
 <div class="wrap">
   <section class="sec" id="cgl" style="padding-top:30px"><div class="cgl rvl"><span class="hotr">🔥 NEW · HOT</span><div><span class="tag" data-hi="नया · CGL 2026">NEW · CGL 2026</span><h2 data-hi="CGL 2026 — सारे प्रश्न, <em>रियल इंटरफ़ेस</em>">CGL 2026 — all questions, <em>real interface</em></h2><p data-hi="CGL 2026 के सारे प्रश्न असली SSC एग्ज़ाम इंटरफ़ेस पर, डिटेल्ड एक्सप्लेनेशन के साथ — बिल्कुल फ्री।">All CGL 2026 questions on the real SSC exam interface, with detailed explanations — completely free.</p><div class="fts"><span data-hi="सारे प्रश्न">All questions</span><span data-hi="रियल इंटरफ़ेस">Real interface</span><span data-hi="डिटेल्ड एक्सप्लेनेशन">Detailed explanations</span><span data-hi="100% फ्री">100% free</span></div><div class="bt"><a class="pill" id="cgA" target="_blank" rel="noopener" data-hi="<i class='fas fa-rocket'></i> CGL 2026 क्विज़ शुरू करें"><i class="fas fa-rocket"></i> Start CGL 2026 quiz</a><button class="pill gh" id="rxB" aria-expanded="false" aria-controls="rxl" onclick="rxTog()" data-hi="और परीक्षाएँ <i class='fas fa-chevron-down rxc'></i>">More exams <i class="fas fa-chevron-down rxc"></i></button></div></div><div class="xw"><span class="fr">100%<br>FREE</span><div class="xs" aria-hidden="true"><div class="xh"><span>SSC · Tier-I · Mock Test</span><span class="xt" id="rxT">59:42</span></div><div class="xs1"><span class="on">General Intelligence</span><span>General Awareness</span><span>Quant</span><span>English</span></div><div class="xb"><div class="xq"><b>Question No. 7</b>Which article of the Constitution deals with the Right to Equality before law?<div class="xo"><i></i>Article 12</div><div class="xo on"><i></i>Article 14</div><div class="xo"><i></i>Article 19</div><div class="xo"><i></i>Article 21</div></div><div class="xp"><small>QUESTION PALETTE</small><div class="xg"><i class="a">1</i><i class="a">2</i><i class="m">3</i><i class="a">4</i><i class="n">5</i><i class="a">6</i><i class="c">7</i><i class="v">8</i><i class="v">9</i><i class="v">10</i><i class="v">11</i><i class="v">12</i><i class="v">13</i><i class="v">14</i><i class="v">15</i><i class="v">16</i></div></div></div><div class="xf"><span>Mark for Review</span><span>Clear</span><span class="g">Save &amp; Next</span></div></div></div><div class="rxl" id="rxl"><div class="rxin"><div class="rxlh" data-hi="अपनी परीक्षा चुनें">Choose your exam</div><div class="rxg" id="rxg"></div></div></div></div></section>
-  <section class="sec" id="cmpq" style="padding-top:34px"><div class="cmp rvl"><span class="hotr">🔥 HOT</span><div><span class="tag" data-hi="नया · कंप्यूटर क्विज़">NEW · COMPUTER QUIZ</span><h2 data-hi="SSC 2025 कंप्यूटर — <em>चैप्टरवाइज़</em>">SSC 2025 Computer — <em>chapterwise</em></h2><p data-hi="SSC 2025 में पूछा गया पूरा कंप्यूटर, चैप्टर-वाइज़ और एक्सप्लेनेशन के साथ — रियल SSC मॉक के साथ। फ्री, बिना विज्ञापन।">Everything SSC asked in computer in 2025 — chapterwise, with explanations and a real SSC-style mock. Free, no ads.</p><div class="cst"><div><b>645</b><span data-hi="प्रश्न">Questions</span></div><div><b>8</b><span data-hi="चैप्टर">Chapters</span></div><div><b>Real</b><span data-hi="SSC मॉक">SSC Mock</span></div></div><a class="pill" id="cmpA" target="_blank" rel="noopener" data-hi="<i class='fas fa-rocket'></i> कंप्यूटर क्विज़ शुरू करें"><i class="fas fa-rocket"></i> Start computer quiz</a></div><div class="chs"><div class="ch"><b>1</b>Computer Basics</div><div class="ch"><b>2</b>Windows</div><div class="ch"><b>3</b>MS Word</div><div class="ch"><b>4</b>MS Excel</div><div class="ch"><b>5</b>PowerPoint</div><div class="ch"><b>6</b>Networking</div><div class="ch"><b>7</b>Email &amp; E-Banking</div><div class="ch"><b>8</b>Cyber Security</div></div></div></section>  <a class="live" id="live" target="_blank" rel="noopener"><span class="dot"></span><div class="t"><b>SSC Stranger Quiz — Latest Phase</b><span>GS · English · Maths · Reasoning — chapterwise, date &amp; shift wise.</span></div><span class="go">Click Here <i class="fas fa-arrow-right"></i></span></a>
+  <section class="sec" id="cmpq" style="padding-top:34px"><div class="cmp rvl"><span class="hotr">🔥 HOT</span><div><span class="tag" data-hi="नया · कंप्यूटर क्विज़">NEW · COMPUTER QUIZ</span><h2 data-hi="SSC 2025 कंप्यूटर — <em>चैप्टरवाइज़</em>">SSC 2025 Computer — <em>chapterwise</em></h2><p data-hi="SSC 2025 में पूछा गया पूरा कंप्यूटर, चैप्टर-वाइज़ और एक्सप्लेनेशन के साथ — रियल SSC मॉक के साथ। फ्री, बिना विज्ञापन।">Everything SSC asked in computer in 2025 — chapterwise, with explanations and a real SSC-style mock. Free, no ads.</p><div class="cst"><div><b>645</b><span data-hi="प्रश्न">Questions</span></div><div><b>8</b><span data-hi="चैप्टर">Chapters</span></div><div><b>Real</b><span data-hi="SSC मॉक">SSC Mock</span></div></div><a class="pill" id="cmpA" target="_blank" rel="noopener" data-hi="<i class='fas fa-rocket'></i> कंप्यूटर क्विज़ शुरू करें"><i class="fas fa-rocket"></i> Start computer quiz</a></div><div class="chs"><div class="ch"><b>1</b>Computer Basics</div><div class="ch"><b>2</b>Windows</div><div class="ch"><b>3</b>MS Word</div><div class="ch"><b>4</b>MS Excel</div><div class="ch"><b>5</b>PowerPoint</div><div class="ch"><b>6</b>Networking</div><div class="ch"><b>7</b>Email &amp; E-Banking</div><div class="ch"><b>8</b>Cyber Security</div></div></div></section>  <section class="sec" style="padding-top:20px"><a class="dvt2 rvl" href="#/about"><span class="hotr">👨‍💻 DEVELOPER</span><div><small>ABOUT · CONTACT DEVELOPER</small><b>Rohit "Stranger" — builder of this academy</b><span>t.me/helpero139bot · ro139139ro@gmail.com</span></div><i class="fas fa-arrow-right"></i></a></section>
+<a class="live" id="live" target="_blank" rel="noopener"><span class="dot"></span><div class="t"><b>SSC Stranger Quiz — Latest Phase</b><span>GS · English · Maths · Reasoning — chapterwise, date &amp; shift wise.</span></div><span class="go">Click Here <i class="fas fa-arrow-right"></i></span></a>
 
   
 
@@ -661,7 +726,45 @@ html.rm .cgl .tag:before{animation:none}
 
 <!-- ABOUT -->
 <main class="view" id="v-about"><div class="wrap"><a class="back" href="#/"><i class="fas fa-arrow-left"></i> Home</a>
-  <div class="sh"><div><span class="mono">The people</span><h2>Behind <em>the academy</em></h2></div></div>
+  <section class="sec rv" style="padding-top:10px"><div class="rvh rvl">
+  <span class="rvbd"><i></i><span data-hi="Collabs के लिए open" data-en="Open to collabs">Open to collabs</span></span>
+  <small class="rvlb">DEVELOPER</small>
+  <p class="rvhi" data-hi="नमस्ते, मैं हूँ" data-en="Hello, I'm">Hello, I'm</p>
+  <h2 class="rvn">ROHIT.</h2>
+  <p class="rvs" data-hi="Aspirant, developer और free quiz builder — पूरा academy मैंने खुद बनाया है।" data-en="Aspirant, developer and free quiz builder — I built this whole academy myself.">Aspirant, developer and free quiz builder — I built this whole academy myself.</p>
+  <div class="rvb"><a class="rvbt p" href="#dev" onclick="document.getElementById('dev').scrollIntoView({behavior:'smooth'});return false" data-hi="Developer से बात करें" data-en="Contact developer">Contact developer</a><a class="rvbt" href="https://t.me/R30083008" target="_blank" rel="noopener" data-hi="चैनल जॉइन करें" data-en="Join channel">Join channel</a></div>
+  <div class="rvst"><div><b>6</b><span data-hi="Exam sites" data-en="Exam sites">Exam sites</span></div><div><b>20k+</b><span data-hi="PYQ प्रश्न" data-en="PYQ questions">PYQ questions</span></div><div><b>100%</b><span data-hi="हमेशा free" data-en="Always free">Always free</span></div><div><b>0</b><span data-hi="Ads" data-en="Ads">Ads</span></div></div>
+</div></section>
+<section class="sec dv" id="dev" style="padding-top:34px"><div class="dvb rvl">
+  <span class="hotr">👨‍💻 DEVELOPER</span>
+  <div class="dvl"><span class="mono">About · the developer</span>
+   <h2 data-hi="मैं यहाँ <em>कैसे पहुँचा</em>" data-en="How I got <em>here</em>">How I got <em>here</em></h2>
+   <p class="dvp" data-hi="मैं <b>Rohit Yadav (Stranger)</b> हूँ — एक सरकारी परीक्षा aspirant और builder। सारा code, design और strategy मैं खुद बनाता हूँ, ताकि हर aspirant को <b>free, fast और clean</b> practice मिले।" data-en="I'm <b>Rohit Yadav (Stranger)</b> — a govt exam aspirant and builder. I write the code, design and strategy myself so every aspirant gets <b>free, fast and clean</b> practice.">I'm <b>Rohit Yadav (Stranger)</b> — a govt exam aspirant and builder. I write the code, design and strategy myself so every aspirant gets <b>free, fast and clean</b> practice.</p>
+   <p class="dvq" data-hi="“अगर मैं इसे free में नहीं दे सकता, तो इसे बनाने का मतलब नहीं।”" data-en="“If I can't give it away free, it isn't finished.”">“If I can't give it away free, it isn't finished.”</p>
+   <div class="dvt"><span>🐍 Web &amp; JS</span><span>🧠 PYQ → Quiz</span><span>⚡ Single-file apps</span><span>🎨 UI design</span><span>🆓 Always free</span></div>
+  </div>
+  <ol class="dvs"><li><i>01</i><div><b data-hi="Prep शुरू" data-en="The grind">The grind</b><span data-hi="सरकारी परीक्षा की तैयारी, PYQ books के साथ।" data-en="Govt exam prep, buried in PYQ books.">Govt exam prep, buried in PYQ books.</span></div></li>
+   <li><i>02</i><div><b data-hi="पहली quiz file" data-en="First quiz file">First quiz file</b><span data-hi="भारी books को साफ़, तेज़ free quizzes में बदला।" data-en="Turned heavy books into clean, fast free quizzes.">Turned heavy books into clean, fast free quizzes.</span></div></li>
+   <li><i>03</i><div><b data-hi="Academy बनी" data-en="Academy is born">Academy is born</b><span data-hi="NTPC, SSC, PET, Steno, Computer — सब एक जगह।" data-en="NTPC, SSC, PET, Steno, Computer — one place.">NTPC, SSC, PET, Steno, Computer — one place.</span></div></li>
+   <li><i>04</i><div><b data-hi="अब: CGL 2026" data-en="Now: CGL 2026">Now: CGL 2026</b><span data-hi="Real interface + detailed explanations, 100% free।" data-en="Real interface + detailed explanations, 100% free.">Real interface + detailed explanations, 100% free.</span></div></li></ol>
+  <div class="dvc"><div class="dvh"><small>CONTACT DEVELOPER</small><b data-hi="कोई bug, idea या collab?" data-en="Bug, idea or collab?">Bug, idea or collab?</b></div>
+   <a class="dvk t" href="https://t.me/helpero139bot" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i><span><small>Telegram</small>t.me/helpero139bot</span></a>
+   <a class="dvk m" href="mailto:ro139139ro@gmail.com"><i class="fas fa-envelope"></i><span><small>Mail</small>ro139139ro@gmail.com</span></a>
+   <a class="dvk j" href="https://t.me/R30083008" target="_blank" rel="noopener"><i class="fas fa-bullhorn"></i><span><small>Join channel</small>t.me/R30083008</span></a></div>
+</div></section>
+<section class="sec rv" id="work" style="padding-top:30px"><div class="rvw rvl">
+  <span class="mono">What I build with</span>
+  <div class="rvtg"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Single-file apps</span><span>PWA</span><span>Vercel</span><span>Netlify</span><span>Telegram</span></div>
+  <h3 class="rvgh">Quiz sites</h3>
+  <div class="rvg">
+   <a class="rvc hot" data-u="CGL" target="_blank" rel="noopener"><small>🔥 NEW</small><b>CGL 2026</b><p>All questions · real interface · detailed explanations</p><div><span>SSC</span><span>Real UI</span><span>Free</span></div></a>
+   <a class="rvc" data-u="COMP" target="_blank" rel="noopener"><small>💻 COMPUTER</small><b>SSC 2025 Computer</b><p>645 Qs · 8 chapters · real SSC-style mock</p><div><span>Chapterwise</span><span>Mock</span></div></a>
+   <a class="rvc" data-u="NTPC" target="_blank" rel="noopener"><small>🚆 NTPC</small><b>NTPC Quiz</b><p>Chapterwise PYQs with explanations</p><div><span>RRB</span><span>PYQ</span></div></a>
+   <a class="rvc" data-u="ALL" target="_blank" rel="noopener"><small>📚 SSC</small><b>All SSC Quiz</b><p>GS · English · Maths · Reasoning</p><div><span>SSC</span><span>Chapterwise</span></div></a>
+   <a class="rvc" data-u="PHASE" target="_blank" rel="noopener"><small>⚡ LIVE</small><b>SSC Stranger Quiz</b><p>Latest phase — date &amp; shift wise</p><div><span>Selection Post</span><span>Phase</span></div></a>
+  </div>
+</div></section>
+  <div class="sh" style="margin-top:56px"><div><span class="mono">The people</span><h2>Behind <em>the academy</em></h2></div></div>
   <div class="ab">
     <article class="pc d"><div class="top"><div class="av"></div><div><span class="mono">&gt; hello_world.exe</span><h2>Rohit Yadav · <em>Stranger</em></h2></div></div>
       <div class="tags"><span>🎂 18 yrs</span><span>🎯 Govt Exam Aspirant</span><span>🤝 Only Help</span><span>🛠️ Developer</span></div>
@@ -694,6 +797,7 @@ html.rm .cgl .tag:before{animation:none}
 <div class="tp" id="tp" role="menu"><h4>Theme</h4>
 <button data-t="light"><i class="sw t-light"></i>Cream</button><button data-t="dark"><i class="sw t-dark"></i>Dark</button><button data-t="midnight"><i class="sw t-midnight"></i>Midnight Blue</button><button data-t="sunrise"><i class="sw t-sunrise"></i>Sunrise</button></div>
 <noscript><section style="padding:24px;max-width:700px;margin:auto"><h1>Stranger's Academy</h1><p>Free chapterwise PYQ quizzes — NTPC, SSC ALL, SSC Steno, SSC Latest Phase. 100% free, no ads. Please enable JavaScript to open the quizzes.</p></section></noscript>
+<div class="nbx" id="nbx" role="status" aria-live="polite"><button class="nx" onclick="nbClose()" aria-label="Close">×</button><b data-hi="⏳ थोड़ा रुकिए" data-en="⏳ Quick heads-up">⏳ Quick heads-up</b><p data-hi="यह free server है — loading में time लगे तो थोड़ा wait कर लेना।" data-en="This runs on a free server — if loading takes a while, please wait a moment.">This runs on a free server — if loading takes a while, please wait a moment.</p><div class="nr"><a href="https://t.me/R30083008" target="_blank" rel="noopener" data-hi="चैनल जॉइन करें" data-en="Join channel">Join channel</a><button onclick="nbClose()" data-hi="ठीक है" data-en="Got it">Got it</button></div></div>
 <div class="cpop" id="cpop" role="dialog" aria-modal="true" aria-labelledby="cpt" onclick="if(event.target===this)cpClose()"><div class="cpb cpx"><button class="x" onclick="cpClose()" aria-label="Close"><i class="fas fa-times"></i></button><div class="ci">🔥</div><span class="tag">NEW · CGL 2026</span><h3 id="cpt">CGL 2026 — all questions, <em>real interface</em></h3><p>Detailed explanations ke saath, bilkul free.</p><a class="pill" id="cgP" target="_blank" rel="noopener" onclick="cpClose()"><i class="fas fa-rocket"></i> Start CGL 2026 quiz</a><a class="cpc" id="cpA" target="_blank" rel="noopener" onclick="cpClose()"><span>💻</span><div><b>Computer Awareness</b><small>SSC 2025 · 645 Qs · 8 chapters</small></div><i class="fas fa-arrow-right"></i></a><a class="lt" href="#" onclick="cpClose();return false">Baad me</a></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -794,7 +898,7 @@ document.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.key
 /* reveal + count */
 function countUp(el){var to=+el.dataset.to||0,suf=el.dataset.suf||'';if(reduce||!to){el.textContent=to+suf;return}var t0=null;(function f(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1100,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)})(performance.now())}
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');if(e.target.dataset.to!==undefined&&!e.target.dataset.d){e.target.dataset.d=1;countUp(e.target)}io.unobserve(e.target)}})},{threshold:.1}):null;
-function observe(){QA('.view.on .cgl,.view.on .ex,.view.on .cc,.view.on .pc,.view.on .tm,.view.on .faq details,.view.on .rl,.view.on .qk,.view.on .rxi,.view.on .cmp,.view.on .rxi,.view.on .cdc,.view.on .tl1,.view.on .gdc,.view.on .mt,.view.on .jc,.view.on .syl,.view.on .cl article').forEach(function(e){if(!e.classList.contains('rvl'))e.classList.add('rvl');if(io)io.observe(e);else e.classList.add('in')});QA('.view.on .stats b').forEach(function(e){if(io)io.observe(e);else countUp(e)})}
+function observe(){QA('.view.on .rvh,.view.on .rvw,.view.on .cgl,.view.on .dvb,.view.on .dvt2,.view.on .ex,.view.on .cc,.view.on .pc,.view.on .tm,.view.on .faq details,.view.on .rl,.view.on .qk,.view.on .rxi,.view.on .cmp,.view.on .rxi,.view.on .cdc,.view.on .tl1,.view.on .gdc,.view.on .mt,.view.on .jc,.view.on .syl,.view.on .cl article').forEach(function(e){if(!e.classList.contains('rvl'))e.classList.add('rvl');if(io)io.observe(e);else e.classList.add('in')});QA('.view.on .stats b').forEach(function(e){if(io)io.observe(e);else countUp(e)})}
 
 /* install */
 var DP=null;addEventListener('beforeinstallprompt',function(e){e.preventDefault();DP=e});
@@ -853,6 +957,12 @@ function examX(i){var e=$('exv');if(!e)return;e.insertAdjacentHTML('beforeend','
  try{var ic=document.querySelector('link[rel=apple-touch-icon]').href,m={name:"Stranger's Academy",short_name:'Stranger',start_url:location.href.split('#')[0],scope:location.href.split('#')[0].replace(/[^\/]*$/,''),display:'standalone',background_color:'#f4efe6',theme_color:'#ff4d1c',icons:[{src:window.__I192,sizes:'192x192',type:'image/png'},{src:window.__I512,sizes:'512x512',type:'image/png'}]};var l=document.createElement('link');l.rel='manifest';l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'}));document.head.appendChild(l)}catch(e){}
 })();
 
+
+/* notice box */
+function nbClose(){var e=$('nbx');if(e)e.classList.remove('on');try{sessionStorage.setItem('saNb','1')}catch(x){}}
+window.nbClose=nbClose;
+(function(){var seen;try{seen=sessionStorage.getItem('saNb')}catch(x){}if(seen)return;setTimeout(function(){var e=$('nbx');if(e){e.classList.add('on');setTimeout(function(){if(e.classList.contains('on'))nbClose()},14000)}},1200)})();
+(function(){var M={CGL:U_CGL,COMP:U_COMP,NTPC:U_NTPC,ALL:U_ALL,PHASE:U_PHASE};QA('[data-u]').forEach(function(a){a.href=safe(M[a.dataset.u])})})();
 applyLang();route();
 var spl=$('spl'),seen=false;try{seen=sessionStorage.getItem('saSpl')}catch(e){}
 function hide(){spl.classList.add('out');try{sessionStorage.setItem('saSpl','1')}catch(e){}}
